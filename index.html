@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jan Vincent R. Angeles</title>
+<meta name="claude:search" content="A personal portfolio website for an automation specialist who builds AI-assisted automation and data tools for real operations problems. It shows a hero with floating app windows, before-and-after impact bars, services, a featured manufacturing case study, an Industry 4.0 digital-flow diagram, a filterable project grid of SQL, Power BI, Excel and automation work, an experience timeline and skills, on a dark charcoal ground with coral and sky-blue accents. Also called a personal website, CV site or developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1013;--bg2:#15181d;--card:#1b1f26;--line:#2a2f38;--ink:#f4f5f7;--soft:#aeb4bf;--coral:#ff6b4a;--sky:#7cc4ff;--sun:#ffd166}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(40px,6.4vw,72px);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,46px);font-weight:600;letter-spacing:-.01em;max-width:20ch}
+h3{font-size:20px;font-weight:600}
+p{margin:0 0 12px;color:var(--soft);max-width:66ch}
+a{color:var(--sky)}
+:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+.kick{color:var(--coral);font-weight:600;margin-bottom:14px;display:block}
+.sub{margin:16px 0 40px;font-size:18px}
+
+nav{position:sticky;top:0;z-index:5;background:rgb(14 16 19/.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;padding:10px max(5vw,16px);overflow-x:auto;white-space:nowrap}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;font-family:Sora;font-weight:600;color:var(--ink);text-decoration:none}
+.mono{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--coral);color:#0e1013;font:700 15px Sora}
+nav a.l{color:var(--soft);text-decoration:none;font-size:15px;padding:12px 0}
+nav a.l:hover{color:var(--ink)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center;position:relative}
+.hero::before{content:"";position:absolute;inset:-20% 0 auto 40%;height:520px;background:radial-gradient(closest-side,rgb(255 107 74/.22),transparent);pointer-events:none}
+.hero h1 span{color:var(--coral)}
+.lead{font-size:19px;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.btn.p{background:var(--coral);border-color:var(--coral);color:#0e1013}
+.btn:hover{transform:translateY(-1px)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:28px;font-size:14px;color:var(--soft)}
+.meta b{color:var(--ink);font-weight:600}
+
+.stage{position:relative;aspect-ratio:1.05;width:100%}
+.win{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 50px rgb(0 0 0/.45);overflow:hidden;animation:bob 7s ease-in-out infinite}
+.win:nth-child(2){animation-delay:-2s}.win:nth-child(3){animation-delay:-4s}.win:nth-child(4){animation-delay:-5s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.bar3{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);font-size:12px;color:var(--soft);align-items:center}
+.bar3 i{width:9px;height:9px;border-radius:50%;background:#3a404b}.bar3 i:first-child{background:var(--coral)}
+.bar3 span{margin-left:8px}
+pre.c{margin:0;padding:12px 14px;font:12.5px/1.6 "JetBrains Mono",monospace;color:#d5d9e0;white-space:pre;overflow:hidden}
+.k{color:var(--coral)}.s{color:var(--sun)}.f{color:var(--sky)}.cm{color:#6b7280}
+.w1{left:0;top:4%;width:62%}
+.w2{right:0;top:0;width:44%;padding:14px}
+.w3{left:8%;bottom:4%;width:56%}
+.w4{right:2%;bottom:12%;width:40%;background:#fff;color:#0e1013;padding:12px 14px;transform:rotate(3deg);animation:none}
+.chart{display:flex;align-items:flex-end;gap:6px;height:110px;margin-top:10px}
+.chart i{flex:1;border-radius:4px 4px 0 0;background:var(--sky)}
+.chart i:nth-child(3n){background:var(--coral)}
+.w2 small,.w4 small{font-size:12px;color:var(--soft)}
+.w2 strong{font:600 26px Sora;display:block}
+.w4 small{color:#5a6070}
+.w4 b{font:600 17px Sora;display:block;margin:2px 0 6px}
+.bc{height:28px;background:repeating-linear-gradient(90deg,#0e1013 0 2px,#fff 2px 4px,#0e1013 4px 5px,#fff 5px 8px,#0e1013 8px 11px,#fff 11px 12px)}
+.ticks{display:flex;gap:8px;font-size:12px;margin-top:6px;color:#5a6070;flex-wrap:wrap}.ticks .on{color:var(--coral);font-weight:600}
+
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);margin-top:clamp(40px,6vw,72px)}
+.strip div{padding:22px 16px 22px 0}
+.strip strong{display:block;font:700 clamp(32px,4.4vw,48px)/1 Sora}
+.strip strong.c{color:var(--coral)}
+.strip span{font-size:14px;color:var(--soft)}
+
+.alt{background:var(--bg2)}
+.ba{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px 48px;margin-top:32px}
+.ba article{border-top:1px solid var(--line);padding-top:18px}
+.ba h3{font-size:18px;margin-bottom:14px}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) 120px;gap:12px;align-items:center;font-size:14px;color:var(--soft);margin-bottom:8px}
+.row i{display:block;height:16px;border-radius:4px;background:#3a404b}
+.row.a i{background:var(--coral)}
+.row b{color:var(--ink);font-weight:600;font-size:15px}
+.note{font-size:14px;margin-top:20px}
+.svc.i4{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin:32px 0 36px;counter-reset:f}
+.flow div{position:relative;padding:18px 22px 18px 16px;background:var(--card);border:1px solid var(--line);margin-right:14px;border-radius:12px}
+.flow div::after{content:"";position:absolute;right:-13px;top:50%;width:12px;height:2px;background:var(--coral)}
+.flow div:last-child{margin-right:0}.flow div:last-child::after{display:none}
+.flow small{display:block;font-size:13px;color:var(--sun);font-weight:600;margin-bottom:4px}
+.flow b{display:block;font:600 16px/1.2 Sora;margin-bottom:6px}
+.flow span{font-size:14px;color:var(--soft);line-height:1.45;display:block}
+.flow div.hl{border-color:var(--coral)}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px}.flow div:nth-child(3n)::after{display:none}.flow div:nth-child(3n){margin-right:0}}
+@media(max-width:560px){.flow{grid-template-columns:minmax(0,1fr)}.flow div{margin-right:0}.flow div::after{right:auto;left:24px;top:auto;bottom:-13px;width:2px;height:12px}.flow div:nth-child(3n)::after{display:block}.flow div:last-child::after{display:none}}
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:16px;background:rgb(124 196 255/.12)}
+.ic svg{width:24px;height:24px;stroke:var(--sky);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc div:nth-child(odd) .ic{background:rgb(255 107 74/.12)}.svc div:nth-child(odd) .ic svg{stroke:var(--coral)}
+.svc h3{margin-bottom:8px}.svc p{margin:0;font-size:15px}
+
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:s}
+.steps div{padding:18px 18px 0 0;border-top:3px solid var(--line);position:relative}
+.steps div:first-child{border-color:var(--coral)}
+.steps b{display:block;font:600 17px Sora;margin-bottom:6px}
+.steps p{font-size:15px;margin:0}
+
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:36px}
+.feat{background:linear-gradient(160deg,#20252e,#15181d);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,36px)}
+.feat ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.feat li{padding-left:28px;position:relative;color:var(--soft)}
+.feat li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:4px;background:var(--coral)}
+.feat li b{color:var(--ink)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.tl time{color:var(--sky);font-weight:600}
+.tl span{color:var(--soft)}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--soft);font:500 15px Inter;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:18px}
+.pj{background:var(--card);border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;overflow:hidden;transition:border-color .2s,transform .2s}
+.pj:hover{border-color:#454c58;transform:translateY(-3px)}
+.thumb{height:120px;position:relative;overflow:hidden}
+.thumb svg{position:absolute;inset:0;width:100%;height:100%}
+.pj .in{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cat{font-size:13px;color:var(--sun);font-weight:600}
+.pj p{margin:0;font-size:15px}
+.pj ul{margin:0;padding-left:18px;color:var(--soft);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:#242a33;color:#cfd5de}
+.pj a.go{font-weight:600;text-decoration:none;font-size:15px}
+.pj a.go:hover{text-decoration:underline}
+
+.xp{display:grid;gap:0;margin-top:32px}
+.xp article{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;padding:26px 0;border-top:1px solid var(--line)}
+.xp .when{color:var(--soft);font-size:15px}
+.xp .when b{display:block;color:var(--ink);font:600 18px Sora;margin-bottom:4px}
+.xp ul{margin:8px 0 0;padding-left:18px;color:var(--soft)}
+
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:32px}
+.sk h3{font-size:17px;margin-bottom:12px;color:var(--coral)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:14px;color:var(--ink);background:var(--card)}
+
+.contact{background:var(--coral);color:#0e1013}
+.contact h2{color:#0e1013;max-width:18ch}
+.contact p{color:#2b1a14;font-size:18px}
+.contact .btn{background:#0e1013;color:#fff;border-color:#0e1013}
+.contact .btn.o{background:transparent;color:#0e1013;border-color:#0e1013}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+@media(max-width:900px){.hero,.case{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:24px}.xp article{grid-template-columns:minmax(0,1fr);gap:6px}}
+@media(max-width:560px){.strip{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}pre.c{font-size:10.5px}.w2 strong{font-size:20px}.chart{height:70px}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="logo" href="#top"><span class="mono">JA</span>Jan Vincent R. Angeles</a>
+ <a class="l" href="#impact">Impact</a><a class="l" href="#services">Services</a><a class="l" href="#case">Case study</a><a class="l" href="#industry40">Industry 4.0</a><a class="l" href="#projects">Projects</a><a class="l" href="#experience">Experience</a><a class="l" href="#skills">Skills</a><a class="l" href="#contact">Contact</a>
+</div></nav>
+
+<header class="band" id="top"><div class="wrap">
+ <div class="hero">
+  <div>
+   <span class="kick">Process automation · Digital manufacturing · Data analysis</span>
+   <h1>I automate the work that <span>slows operations down.</span></h1>
+   <p class="lead">I'm Jan Vincent R. Angeles, a Work Planning Engineer and licensed Aeronautical Engineer. I've replaced manual ERP extraction, job paperwork, labels and status reports with web apps, scripts and live dashboards. At ETS I also connected the BOM, the ERP, the machine programs and the shop floor into one digital flow. I'm open to remote automation and digital manufacturing roles.</p>
+   <div class="cta"><a class="btn p" href="#contact">Hire me</a><a class="btn" href="#projects">See my work</a></div>
+   <div class="meta"><span><b>Based in</b> the Philippines</span><span><b>Open to</b> automation and Industry 4.0 roles</span><span><b>Certified</b> DataCamp SQL, Python, Power BI</span></div>
+  </div>
+  <div class="stage" aria-label="Collage of tools I build: code, a dashboard, an SQL query and a handling-unit label">
+   <div class="win w1"><div class="bar3"><i></i><i></i><i></i><span>bending-tools.js</span></div>
+<pre class="c"><span class="cm">// Delem .dld → tool list per job</span>
+<span class="k">const</span> xml = <span class="f">parse</span>(dld);
+<span class="k">const</span> len = <span class="f">max</span>(configs.<span class="f">map</span>(c =&gt;
+  <span class="f">sum</span>(c.segments, <span class="s">'width'</span>)));
+job.tools.<span class="f">push</span>({ punch, die, len });</pre></div>
+   <div class="win w2"><small>Jobs planned</small><strong>48 units</strong><div class="chart"><i style="height:90%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:62%"></i></div></div>
+   <div class="win w3"><div class="bar3"><i></i><i></i><i></i><span>inventory-risk.sql</span></div>
+<pre class="c"><span class="k">SELECT</span> part_no, aircraft,
+  <span class="f">RANK</span>() <span class="k">OVER</span> (<span class="k">PARTITION BY</span> aircraft
+    <span class="k">ORDER BY</span> cost <span class="k">DESC</span>) <span class="k">AS</span> rk
+<span class="k">FROM</span> materials <span class="k">WHERE</span> risk = <span class="s">'CRITICAL'</span>;</pre></div>
+   <div class="win w4"><small>(5J) HU ID</small><b>BD01-42-14</b><div class="bc"></div><div class="ticks"><span>Laser</span><span class="on">■ Bending</span><span>Subcon</span><span>Packing</span></div></div>
+  </div>
+ </div>
+ <div class="strip">
+  <div><strong class="c">~45%</strong><span>faster material preparation after automating ERP extraction</span></div>
+  <div><strong>60%</strong><span>less material wastage on the next aircraft check</span></div>
+  <div><strong>21</strong><span>automation tools in daily shop-floor use</span></div>
+  <div><strong>1 day</strong><span>to rebuild a planning tool from v5 to a working v7</span></div>
+ </div>
+</div></header>
+
+<section class="band" id="impact"><div class="wrap">
+ <span class="kick">Impact</span>
+ <h2>Before and after automation</h2>
+ <div class="ba" id="ba"></div>
+ <p class="note">Figures from my work at Singapore Airlines Engineering (material planning) and ETS Products Philippines (production planning).</p>
+</div></section>
+
+<section class="band alt" id="services"><div class="wrap">
+ <span class="kick">What I can do for you</span>
+ <h2>Automation and AI solutions for real-world problems</h2>
+ <p class="sub">I start from the process that eats your team's hours, whether it's ERP exports, reports, documents, labels or schedules. Then I use AI to build the automation fast and test it on your real data until it holds up.</p>
+ <div class="svc" id="svc"></div>
+ <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" id="case"><div class="wrap">
+ <span class="kick">Featured case study · ETS Products Philippines</span>
+ <h2>A full planning system for a new product line, built in five weeks with AI</h2>
+ <div class="case">
+  <div class="feat">
+   <h3>The problem</h3>
+   <p>The E12 V7.1 display and flooring system has hundreds of laser-cut, bent, welded and coated parts. Planning ran on a spreadsheet tool that needed rebuilding, and every job's paperwork, labels and status had to be made by hand.</p>
+   <h3 style="margin-top:20px">What I built</h3>
+   <ul>
+    <li><b>Planning Builder web app</b> that turns the Engineering BOM into an Odoo import, planning workbook, laser and bending schedules, commissions and labels.</li>
+    <li><b>Machine file decoders</b> for CypCut nest files and Delem bending programs, giving labelled nest maps and tool lists per job.</li>
+    <li><b>QC first-article system</b> with green-light status per part and live failed / open lists in Odoo.</li>
+    <li><b>Live Odoo monitoring</b> for laser, bending, welding, assembly and powder coating, updated by the floor every day.</li>
+    <li><b>Serial production plan</b> for 4 batches × 12 units across lasers, 3 press brakes, welding and assembly.</li>
+   </ul>
+  </div>
+  <div>
+   <ol class="tl" id="tl"></ol>
+   <p style="margin-top:18px">Result: 19 laser and 15 bending jobs, 8 welding and 10 assembly jobs, 6 powder-coat shipments and 43 logged change requests, all from one set of rules kept in the repository.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band alt" id="industry40"><div class="wrap">
+ <span class="kick">Industry 4.0 · Digital manufacturing</span>
+ <h2>One digital flow from the engineering BOM to the shop floor</h2>
+ <p class="sub">Before, the same part data was typed again at every step. Now each step reads it from the one before, and the floor's progress flows back as live status.</p>
+ <div class="flow" id="flow"></div>
+ <div class="svc i4" id="i4"></div>
+ <p class="note">What this is not: no sensors on the machines, no MES and no OEE tracking yet. It's the data foundation those would sit on.</p>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+ <span class="kick">Projects</span>
+ <h2>Everything on my GitHub, and what it does</h2>
+ <div class="filters" id="filters" role="toolbar" aria-label="Filter projects"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band alt" id="experience"><div class="wrap">
+ <span class="kick">Experience</span>
+ <h2>From planning jobs to automating them</h2>
+ <div class="xp">
+  <article><div class="when"><b>Work Planning Engineer</b>ETS Products Philippines Inc.<br>Clark Freeport Zone · Nov 2026 – present</div><div><p>I plan the series and serial production of a sheet-metal product line, and I automate the planning work with an AI coding agent.</p><ul><li>Built the ETS Planning Builder: the Engineering BOM becomes Odoo imports, schedules, shop-floor commissions and handling-unit labels</li><li>Wrote 21 PowerShell and Excel automation tools for QC, labels, forms and reports</li><li>Decoded CypCut nesting and Delem bending files to generate nest maps and tool lists automatically</li><li>Built live Odoo ERP monitoring and scheduled 48 units across lasers, 3 press brakes, welding and assembly</li><li>Introduced handling-unit traceability with Code128 and Data Matrix labels (part, quantity, job, next process)</li><li>Digitised first-article inspection: QC results in the ERP release each part for mass production</li></ul></div></article>
+  <article><div class="when"><b>Material Planner</b>Singapore Airlines Engineering<br>Aviation MRO · Feb 2025 – Oct 2026</div><div><p>I planned materials for heavy aircraft maintenance checks on Quantum Control, Trax and RAMCO.</p><ul><li>Built the BOM Bot Precisioning (BBP) tool to automate historical material data extraction from Quantum Control into Excel. Material preparation went from 20 days to 10–12 days (about 45% faster).</li><li>Traced about 125,000 units of unused material on one check to expired sealants and proposed a min-max consignment model. Wastage on the next check fell 60%, to about 50,000 units, and the model became team standard.</li><li>Produced Power BI dashboards and reports for senior management</li></ul></div></article>
+  <article><div class="when"><b>Education and certifications</b>2020 – 2024</div><div><p>B.S. Aeronautical Engineering, PATTS College of Aeronautics (Academic Achiever 2021–2022). Licensed Aeronautical Engineer (PRC, 2024). DataCamp: Associate Data Analyst in SQL, Data Analyst in Python, Data Analyst in Power BI. TOEIC 850/990.</p></div></article>
+ </div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+ <span class="kick">Skills</span>
+ <h2>Tools I use to get it done</h2>
+ <div class="sk" id="sk"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+ <h2>Have a process that still runs on copy-paste?</h2>
+ <p>I'm looking for a remote automation or AI solutions role. Send me the problem and I'll show you how I'd automate it.</p>
+ <div class="cta" style="margin-top:24px"><a class="btn" href="https://linkedin.com/in/vincentangeles">LinkedIn</a><a class="btn o" href="https://github.com/jv-angeles">GitHub</a></div>
+ <p style="margin-top:20px;font-size:16px">Email: <b>janvincent.angeles1018@gmail.com</b></p>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Jan Vincent R. Angeles</span><span>github.com/jv-angeles</span></div></footer>
+
+<script>
+{
+const ico={
+ bot:'<rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M8 14h.01M16 14h.01M9 18h6"/>',
+ flow:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14"/>',
+ db:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/>',
+ chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+ file:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>',
+ cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/>'
+};
+const svc=[
+ ['bot','AI-built business tools','Web apps and scripts built with an AI coding agent, from idea to a tool your team uses, in days instead of months.'],
+ ['flow','Process automation','Excel, PowerShell and browser automation that removes repetitive copy-paste: reports, labels, forms and printing.'],
+ ['db','Data analysis with SQL','PostgreSQL analyses of inventory, usage and cost data that point to the stock, waste and spend worth acting on.'],
+ ['chart','Dashboards and live monitoring','Power BI and ERP spreadsheet dashboards that update from the source, so status is never re-typed.'],
+ ['cal','Planning and scheduling','Capacity, shift and job sequencing for production lines, with replans when machines, deadlines or quantities change.'],
+ ['file','Digital manufacturing','Connecting BOM, ERP, machine programs and the shop floor: barcode traceability, live job status and digital QC records.']
+];
+const flow=[['Engineering','Engineering BOM','Every part, revision, material and process, read as the single source.'],['Planning','Planning Builder','Groups jobs, calculates run times, generates schedules and Odoo imports.'],['ERP','Odoo','Products, routings and live schedules for laser, bending, welding and assembly.'],['Machines','CypCut and Delem files','Nesting and press brake programs decoded into nest maps and tool lists.'],['Shop floor','Barcode labels','Each handling unit carries Code128 and Data Matrix codes and its next process.'],['Feedback','Live status and QC','Floor input and inspection results update job status and release parts.']];
+document.getElementById('flow').innerHTML=flow.map(([s,b,t],i)=>`<div class="${i===5?'hl':''}"><small>${s}</small><b>${b}</b><span>${t}</span></div>`).join('');
+const i4=[['flow','Digital thread','The BOM drives the planning workbook, Odoo product import, schedules and shop-floor documents, so part data is entered once.'],['file','Machine data integration','Read the native files of the CypCut laser nesting software and Delem press brake controller instead of re-typing their data.'],['chart','Real-time production tracking','The floor enters produced quantities once in Odoo; job, batch and work-centre status update by formula.'],['db','Traceability and digital QC','Handling-unit labels follow VDA 4994 fields, and first-article results in the ERP give each part its green light.']];
+document.getElementById('i4').innerHTML=i4.map(([i,h,p])=>`<div><span class="ic"><svg viewBox="0 0 24 24">${ico[i]}</svg></span><h3>${h}</h3><p>${p}</p></div>`).join('');
+document.getElementById('svc').innerHTML=svc.map(([i,h,p])=>`<div><span class="ic"><svg viewBox="0 0 24 24">${ico[i]}</svg></span><h3>${h}</h3><p>${p}</p></div>`).join('');
+const steps=[['Understand','Sit with the people who do the work and list the real rules.'],['Capture','Write the rules down once, so every tool follows the same logic.'],['Build with AI','Use an AI agent to write the app, script or query quickly.'],['Test on real data','Run it on the actual BOM, export or schedule and check every row.'],['Hand over','Ship it to the floor, keep a change log, and improve on request.']];
+document.getElementById('steps').innerHTML=steps.map(([b,p])=>`<div><b>${b}</b><p>${p}</p></div>`).join('');
+
+const tl=[['12 Nov','Planning Builder v5 → v7, Odoo product import'],['13–17 Nov','Schedules by material, priority tiers, commissions and GTL labels, series start'],['18–26 Nov','QC first-article system, roller bending, CypCut nest maps'],['30 Nov','Re-cut jobs, Delem bending tool lists, file naming standard'],['1–3 Dec','Batches 2 and 3, welding and assembly schedules and commissions'],['7–15 Dec','Powder-coat tracker, six shipments, returns from inventory'],['11–17 Dec','48-unit serial plan, work-centre plan, weld runs, mechanical works']];
+document.getElementById('tl').innerHTML=tl.map(([d,t])=>`<li><time>${d}</time><span>${t}</span></li>`).join('');
+
+const art={
+ ai:['#ff6b4a','#3a1d16'],sql:['#7cc4ff','#132536'],bi:['#ffd166','#2e2611'],xl:['#7cc4ff','#1d2430']
+};
+const P=[
+ {c:'ai',cat:'Automation',t:'ETS Planning Builder',d:'One-page web app that reads an Engineering BOM and generates the Odoo product import, planning workbook, laser and bending schedules, operator and logistics commissions and GTL labels.',h:['Job grouping by material and thickness, five priority tiers','Run times from laser speeds and bends per part','Labels with Code128 and Data Matrix, 4 per A4'],g:['JavaScript','SheetJS','ExcelJS','jsPDF','pdf-lib'],u:'https://github.com/jv-angeles/planning_automation',l:'planning_automation (private)'},
+ {c:'ai',cat:'Automation',t:'Laser nest maps from CypCut files',d:'Decoded the CypCut .lxds format (zipped XML plus binary geometry) and redrew every nest sheet with part labels, so operators find each part on the sheet.',h:['Little-endian polylines, arcs and circles parsed in the browser','A3 / A4 maps per laser job, drawing revision check'],g:['JavaScript','Binary parsing','PDF'],u:'https://github.com/jv-angeles/planning_automation',l:'planning_automation (private)'},
+ {c:'ai',cat:'Automation',t:'Bending tool lists from Delem programs',d:'Reads zipped Delem .dld bending programs and lists the punch and die tools and lengths each bending job needs.',h:['Longest tool configuration per program, not an impossible sum'],g:['JavaScript','XML'],u:'https://github.com/jv-angeles/planning_automation',l:'planning_automation (private)'},
+ {c:'ai',cat:'Automation',t:'QC first-article inspection system',d:'Tracks one piece per part number through cutting and bending checks to a green light for mass production, with live failed and open lists in Odoo.',h:['Odoo-safe formulas (FILTER, VSTACK, HSTACK)','Formula diff and entry hashing before re-uploads','Status one-pager and job reports for management'],g:['PowerShell','Excel COM','Odoo'],u:'https://github.com/jv-angeles/planning_automation',l:'planning_automation (private)'},
+ {c:'ai',cat:'Automation',t:'Shop-floor labels, forms and reports',d:'Scripts that produce bending doables, subcon lists, FAI OK labels and signs, label reprints cut from 4-up PDFs, transmittal and re-cut request forms.',h:['21 tools in PowerShell and HTML','Single-page print jobs to avoid back-to-back printing'],g:['PowerShell','Edge headless','HTML'],u:'https://github.com/jv-angeles/planning_automation',l:'planning_automation (private)'},
+ {c:'ai',cat:'Automation',t:'BOM Bot Precisioning (BBP)',d:'Automates the extraction of historical material data from the Quantum Control ERP into Excel for aircraft check preparation at Singapore Airlines Engineering.',h:['Material preparation cut from 20 days to 10–12 days (about 45% faster)','Adopted as standard practice by the planning team'],g:['Excel','Quantum Control (Oracle)','ERP automation']},
+ {c:'xl',cat:'Planning',t:'Serial production plan, 48 units',d:'Live Odoo schedule for 4 batches of 12 units across Durma and Suda lasers, 3 press brakes, welding stations and assembly teams, aimed at January container dates.',h:['Shift patterns, holidays and daily coating shipments','Powder-coat ship-out forecast and live stock-based readiness'],g:['Odoo spreadsheet','Scheduling','Capacity planning']},
+ {c:'sql',cat:'SQL & data',t:'Aircraft Inventory Risk Intelligence',d:'Five PostgreSQL analyses on an anonymised MRO materials dataset of 4,860 rows across 5 aircraft.',h:['Critical stock-risk flags and wastage by system area','Cross-aircraft usage variance, running-cost Pareto','Fleet-wide health scorecard'],g:['PostgreSQL','CTEs','Window functions'],u:'https://github.com/jv-angeles/aircraft-inventory-risk-intelligence',l:'aircraft-inventory-risk-intelligence'},
+ {c:'sql',cat:'SQL & data',t:'Data Analytics Portfolio',d:'Three SQL analyses on cleaned Quantum Control ERP exports: commonly used materials, material wastage and credit-back.',h:['Five CSV exports combined and cleaned','Blank and #N/A values removed, snake_case schema'],g:['PostgreSQL','Data cleaning'],u:'https://github.com/jv-angeles/data-analytics-portfolio',l:'data-analytics-portfolio'},
+ {c:'xl',cat:'Excel tools',t:'Post-Check Report',d:'Material analysis after a heavy maintenance check on an anonymised wide-body aircraft, with findings and recommendations.',h:['Unused direct stock: procured but not used','Credit-back rate: 10.72% on preloads, 2.20% on-check','Stock entries against the inspection cutoff'],g:['Excel','Quantum Control ERP'],u:'https://github.com/jv-angeles/post-check-report',l:'post-check-report'},
+ {c:'xl',cat:'Excel tools',t:'Material Precisioning Evaluation',d:'Excel workflow that compares task numbers from 3 to 7 similar past aircraft workpacks and gives a HISTORY / PRELOAD / ACCESS decision for each material.',h:['Built for live MRO planning use','Lookup and decision logic in a reusable template'],g:['Excel','XLOOKUP','Decision matrix'],u:'https://github.com/jv-angeles/Material-Frequency-Analysis',l:'Material-Frequency-Analysis'},
+ {c:'bi',cat:'Dashboards',t:'Customer churn dashboard',d:'Nine-page Power BI report on the Databel churn dataset: demographics, contract types, payment plans and extra charges, with a summary page.',h:['DAX measures and calculated columns','Bar, line, donut, scatter, map and slicers'],g:['Power BI','DAX','Power Query'],u:'https://github.com/jv-angeles/power_bi_projects',l:'power_bi_projects'},
+ {c:'bi',cat:'Profile',t:'GitHub profile and learning roadmap',d:'Profile README that sets out the move from material planning into data analytics, with a public roadmap of what is done and what is next.',h:['Done: SQL analyses, business-insight write-ups','Next: Power BI dashboards, end-to-end capstone'],g:['Markdown','GitHub'],u:'https://github.com/jv-angeles/jv-angeles',l:'jv-angeles'}
+];
+const thumb=(c,i)=>{const[a,b]=art[c];let s=`<svg viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice"><rect width="400" height="120" fill="${b}"/>`;
+ if(c==='ai')s+=`<g fill="none" stroke="${a}" stroke-width="2"><rect x="30" y="22" width="${90+i*8}" height="58" rx="4"/><circle cx="${210+i*10}" cy="56" r="26"/><path d="M260 30h${80-i*6}v60h-${80-i*6}z"/></g><g fill="${a}" opacity=".35"><rect x="44" y="34" width="40" height="22" rx="2"/><rect x="290" y="44" width="30" height="30"/></g>`;
+ else if(c==='sql')s+=[...Array(12)].map((_,k)=>`<rect x="${24+k*31}" y="${100-((k*37+i*13)%60+20)}" width="20" height="${(k*37+i*13)%60+20}" rx="3" fill="${k%4?a:'#ff6b4a'}" opacity="${k%4?.8:1}"/>`).join('');
+ else if(c==='bi')s+=`<circle cx="70" cy="60" r="34" fill="none" stroke="${a}" stroke-width="14" stroke-dasharray="150 214"/><polyline points="140,90 190,60 240,72 290,30 340,46 380,20" fill="none" stroke="${a}" stroke-width="3"/><g fill="${a}" opacity=".5"><rect x="140" y="96" width="240" height="6" rx="3"/></g>`;
+ else s+=[...Array(5)].map((_,r)=>[...Array(8)].map((_,k)=>`<rect x="${20+k*46}" y="${12+r*20}" width="42" height="16" rx="2" fill="${(r+k+i)%5===0?a:'#2a3340'}"/>`).join('')).join('');
+ return s+'</svg>'};
+const cats=['All',...new Set(P.map(p=>p.cat))];
+const fl=document.getElementById('filters'),gr=document.getElementById('grid');
+let cur='All';
+const draw=()=>{gr.innerHTML=P.filter(p=>cur==='All'||p.cat===cur).map((p,i)=>`<article class="pj"><div class="thumb">${thumb(p.c,i)}</div><div class="in"><span class="cat">${p.cat}</span><h3>${p.t}</h3><p>${p.d}</p><ul>${p.h.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${p.g.map(x=>`<span>${x}</span>`).join('')}</div>${p.u?`<a class="go" href="${p.u}">${p.l} →</a>`:''}</div></article>`).join('');
+ fl.innerHTML=cats.map(c=>`<button type="button" id="f-${c.replace(/\W+/g,'')}" aria-pressed="${c===cur}">${c}</button>`).join('')};
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.textContent;draw()});
+draw();
+
+const sk=[['Automation & AI',['AI coding agents (Claude Code)','Rules and prompt design','JavaScript','PowerShell 5.1','Excel COM automation','PDF and label generation','HTML / CSS','Git & GitHub']],['Data & analytics',['Python (Pandas, NumPy)','SQL','PostgreSQL','CTEs & window functions','Power BI','DAX','Power Query','Advanced Excel']],['Industry 4.0',['Digital thread (BOM to ERP to floor)','Real-time production tracking','Barcode and Data Matrix traceability','VDA 4994 handling units','CNC laser and press brake program data','Digital QC records']],['Systems & integration',['Odoo ERP & spreadsheets','Quantum Control (Oracle)','Trax','RAMCO','SharePoint','XML and binary file parsing','Barcodes: Code128, Data Matrix']],['Operations',['Production planning & control','Material planning','Capacity & shift scheduling','Root-cause analysis','QC first-article inspection','Aviation MRO']]];
+const ba=[['Material preparation per aircraft check','days',[['Before',20,'20 days'],['After',11,'10–12 days']]],['Unused material on an aircraft check','units',[['Before',125,'~125,000 units'],['After',50,'~50,000 units']]]];
+const mxb={days:20,units:125};
+document.getElementById('ba').innerHTML=ba.map(([h,u,r])=>`<article><h3>${h}</h3>${r.map(([n,v,t],i)=>`<div class="row ${i||!u?'a':''}"><span>${n}</span><i style="width:${v/mxb[u]*100}%"></i><b>${t}</b></div>`).join('')}</article>`).join('');
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div><h3>${h}</h3><div class="chips">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
